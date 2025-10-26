@@ -1,58 +1,56 @@
-# 🃏 Super Trunfo – Cidades do Brasil
+🎴 Projeto: Super Trunfo – Cidades do Brasil  
+Autora: Jaine Rupolo  
+Curso: Ciência da Computação (1º semestre)  
+Disciplina: Introdução à Linguagem C  
+Tema: Estruturas, funções, operadores condicionais e interação com o usuário  
+Ano: 2025  
 
-Projeto desenvolvido em linguagem **C**, simulando um jogo de **Super Trunfo** entre cartas de cidades brasileiras.  
-O programa compara dois atributos escolhidos pelo jogador e determina a cidade vencedora.
+💡 Descrição do Projeto  
+Este projeto foi desenvolvido como parte do aprendizado sobre **estruturas em C (`struct`)**,  
+**funções**, **condicionais (`if`, `switch`, operador ternário)** e **entradas de dados com `scanf()`**.  
 
----
+A proposta é simular um jogo de **Super Trunfo** entre duas cidades brasileiras, comparando atributos como:  
+população, área, PIB, pontos turísticos, densidade populacional e PIB per capita.  
 
-## 📘 Sobre o Projeto
+O jogador escolhe dois atributos diferentes e o sistema informa:  
+- O vencedor de cada atributo individual  
+- O vencedor final pela soma total dos atributos  
 
-O objetivo deste trabalho é demonstrar o uso de **estruturas (`struct`)**, **funções**, **condicionais (`if`, `switch`, operador ternário)** e **entradas de usuário (`scanf`)** na linguagem C.
+O foco é praticar o uso de estruturas de dados, cálculos derivados e lógica condicional de forma interativa.  
 
-O programa trabalha com duas cartas — cada uma representando uma cidade — e realiza cálculos automáticos como:
-
-- **Densidade populacional**
-- **PIB per capita**
-
-Em seguida, o jogador escolhe **dois atributos diferentes** para comparar, e o sistema mostra:
-- O vencedor de cada atributo individualmente  
-- O vencedor final pela **soma total dos atributos**
-
----
-
-## ⚙️ Funcionalidades
-
-- Estrutura de dados (`struct Carta`)
-- Cálculo automático de métricas derivadas
-- Comparação entre dois atributos escolhidos pelo usuário
-- Identificação do vencedor de cada rodada e da partida final
-- Validação de entrada para evitar opções repetidas ou inválidas
-- Exibição organizada dos resultados no terminal
-
----
-
-## 🧮 Atributos disponíveis
-
-| Código | Atributo               | Vence com o... |
-|:------:|:-----------------------|:---------------|
-| 1 | População              | Maior valor |
-| 2 | Área (km²)             | Maior valor |
-| 3 | PIB (R$)               | Maior valor |
-| 4 | Pontos Turísticos      | Maior valor |
+🏙️ Cartas e Atributos  
+| Código | Atributo | Critério de Vitória |
+|:------:|:----------|:--------------------|
+| 1 | População | Maior valor |
+| 2 | Área (km²) | Maior valor |
+| 3 | PIB (R$) | Maior valor |
+| 4 | Pontos Turísticos | Maior valor |
 | 5 | Densidade Populacional | **Menor valor** |
-| 6 | PIB per Capita (R$)    | Maior valor |
+| 6 | PIB per Capita (R$) | Maior valor |
 
----
+📊 Cálculos automáticos no programa:  
+- **Densidade populacional** = população ÷ área  
+- **PIB per capita** = PIB ÷ população  
 
-## 🧩 Estrutura do Código
+🧠 O que aprendi com este projeto  
+- Como declarar e manipular **estruturas (`struct`)** em C  
+- Criação de **funções** para modularizar e organizar o código  
+- Uso de **condicionais** e **operadores lógicos**  
+- Validação de entradas e controle de fluxo  
+- Cálculos automáticos baseados em variáveis do usuário  
+- Importância da **clareza, indentação e comentários** no código  
+- E que a programação é como um jogo de estratégia: requer lógica, equilíbrio e atenção aos detalhes 💗  
 
-- **`struct Carta`** → Representa cada cidade e seus atributos.  
-- **`calcularMetricas()`** → Calcula densidade populacional e PIB per capita.  
-- **`obterValor()`** → Retorna o valor do atributo escolhido para comparação.  
-- **`exibirCartas()`** → Mostra os dados básicos das cartas.  
-- **`exibirMenuAtributos()`** → Exibe o menu de seleção de atributos.  
+🎮 Como o jogo funciona  
+1. O jogador escolhe **duas cidades** (já pré-cadastradas no código).  
+2. Escolhe **dois atributos diferentes** para comparar.  
+3. O sistema exibe:  
+   - Os valores comparados de cada carta  
+   - O vencedor de cada atributo  
+   - A cidade vencedora pela soma total  
 
----
-
-## 🧠 Exemplo de Execução
-
+🧩 Como executar o código  
+1. Baixe o arquivo `super_trunfo.c`  
+2. Compile o programa no terminal com:  
+   ```bash
+   gcc super_trunfo.c -o super_trunfo
